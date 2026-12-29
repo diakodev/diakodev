@@ -14,7 +14,7 @@ I'm constantly learning new technologies and improving my skills by building rea
 
 ### Front-End
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,sass,bootstrap,tailwind)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,sass,ai,typescript,nextjs,bootstrap,tailwind)](https://skillicons.dev)
 
 ### 🔧 Tools
 
